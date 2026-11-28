@@ -167,3 +167,7 @@ baseline/pre-redesign-2026-09-15
 ```
 
 Wirebot App documentation is read-only from this workstream.
+
+### Wirebot prototype crosswalk
+
+[Wirebot prototype runtime BOM](https://github.com/Startempire-Wire/agent-driven-life-business-os/blob/a21e1e9baa9819faa58317cc198f7d8694c8be53/docs/agent-os-golden-path/wirebot-prototype-runtime-bom.md#matrix-by-first-eligible-expression) — Conditional downstream governed workforce interface; not the Composer owner or proof of operating this extension. WB-C01/C02.
